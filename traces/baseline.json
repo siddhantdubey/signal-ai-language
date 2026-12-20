@@ -1,0 +1,22 @@
+{
+ "one_part_formula_pct": 70.82,
+ "line_ups": 10626,
+ "one_part_all_line_ups_pct": {
+  "shape": 70.82,
+  "colour": 70.82
+ },
+ "simulated_rounds": 200000,
+ "one_part_simulated_pct": {
+  "shape": 70.81,
+  "colour": 70.86
+ },
+ "pairs": 100,
+ "mean_unseen_pct": 78.15,
+ "pairs_at_or_below_one_part": 21,
+ "pairs_exactly_on_it": 1,
+ "held_out_sets": {
+  "sets": 100,
+  "distinct": 66,
+  "one_per_shape_and_colour": true
+ }
+}

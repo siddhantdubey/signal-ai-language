@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>Two AIs, one made-up code</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{background:#fbf9f4;color:#222b31;margin:0;font:17px/1.45 system-ui,sans-serif}
+main{max-width:560px;margin:auto;padding:20px 16px 56px}
+h1{font:bold 30px/1.12 Georgia,serif;margin:0 0 8px}
+h2{font:bold 22px/1.2 Georgia,serif;margin:30px 0 8px}
+p{margin:0 0 12px}
+#stage{display:block;width:100%;aspect-ratio:1080/640;border-radius:14px;box-shadow:0 0 0 1px #d6cebc;margin:8px 0 12px;background:#fbf9f4}
+.seg{display:flex;gap:8px;margin:0 0 8px}
+.seg button{flex:1;padding:8px 4px;font-size:16px}
+button{font:inherit;color:inherit;min-height:46px;padding:8px 14px;border:1.5px solid #cfc6b2;border-radius:12px;background:#fff;touch-action:manipulation;cursor:pointer}
+button[aria-pressed=true]{background:#222b31;color:#fff;border-color:#222b31}
+#grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+#grid button{padding:0;aspect-ratio:1;display:grid;place-items:center;min-height:0}
+#grid button[aria-pressed=true],.keys button[aria-pressed=true]{background:#fff;border:3px solid #222b31}
+#grid .new{border-style:dashed;border-color:#b4552f}
+svg{display:block;overflow:visible}
+#grid svg{width:68%;height:68%}
+.tok{display:inline-grid;place-items:center;width:38px;height:38px;border:2px solid #222b31;border-radius:10px;background:#fff;vertical-align:middle;margin:0 2px}
+.tok svg{width:68%;height:68%}
+.obj{display:inline-grid;place-items:center;width:38px;height:38px;vertical-align:middle;margin:0 2px}
+.obj svg{width:100%;height:100%}
+.dot{display:block;width:30px;height:30px;border-radius:50%}
+#said{min-height:78px}
+.good{color:#348c54}.bad{color:#d03e30}
+.key{font-size:15px;color:#5c5a52;margin:8px 0 0}
+.sub{margin:14px 0 6px}
+.dash{display:inline-block;width:16px;height:16px;border:2px dashed #b4552f;border-radius:4px;vertical-align:-2px}
+.cols{display:grid;gap:6px;margin:0 0 16px}
+.def{display:grid;grid-template-columns:42px 84px 1fr;align-items:center}
+.row{display:flex;align-items:center;gap:8px}
+.table{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 14px}
+.keys{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:0 0 10px}
+.keys button{padding:0;height:50px;display:grid;place-items:center}
+.keys svg{width:30px;height:30px}
+#chart svg{width:100%;height:auto}
+#chart polyline{fill:none;stroke-width:3;stroke-linejoin:round}
+#chart .tr{stroke:#222b31}#chart .un{stroke:#b4552f}#chart .mean{stroke:#b9b2a2;stroke-dasharray:6 5}
+#chart .ref{stroke:#d6cebc;stroke-width:1.5}
+#chart .ax,#chart .lab{font:24px system-ui,sans-serif;fill:#5c5a52}
+.sw{display:inline-block;width:18px;height:4px;vertical-align:4px;margin:0 4px 0 8px}
+.sw.tr{background:#222b31}.sw.un{background:#b4552f}.sw.mean{background:#b9b2a2}
+</style>
+<main>
+<h1>Two AIs, one made-up code</h1>
+<p>The left player sees an object and sends two signals. The right player sees only the signals and picks from five. Nobody told them what any signal means: they were only ever told "right" or "wrong".</p>
+<div class="seg" id="pair"><button data-k="clear" aria-pressed="true">The clearest pair</button><button data-k="mess" aria-pressed="false">The messiest pair</button></div>
+<div class="seg" id="mode"><button data-m="play" aria-pressed="true">Play now</button><button data-m="replay" aria-pressed="false">Replay training</button></div>
+<canvas id="stage" aria-label="The two players play one round"></canvas>
+<p id="said" aria-live="polite"></p>
+<div id="grid" role="group" aria-label="Pick an object for the sender"></div>
+<p class="key"><span class="dash"></span> never used in this pair's training. Tap any object to make the sender describe it.</p>
+<h2>Their dictionary</h2>
+<button id="dict" aria-expanded="false">Show what the signals mean</button>
+<div id="book" hidden></div>
+<h2>Send your own signals</h2>
+<p>Choose two. The trained receiver picks from all 25 objects. The dictionary describes the sender; the receiver sometimes disagrees.</p>
+<p class="key">First signal</p>
+<div class="keys" id="k0" role="group" aria-label="First signal"></div>
+<p class="key">Second signal</p>
+<div class="keys" id="k1" role="group" aria-label="Second signal"></div>
+<p id="own" aria-live="polite"></p>
+<h2>How this pair learned</h2>
+<div id="chart"></div>
+<p class="key">These are 2 of 100 trained pairs, picked by a rule fixed in advance: the clearest code and the messiest. Across all 100, never-seen objects are right 78.1% of the time (guessing 20%, knowing only one part 70.8%). It is a small code for 25 objects, not a language.</p>
+</main>
+<script type="module" src="./app.js"></script>
+</html>

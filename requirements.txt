@@ -1,0 +1,3 @@
+numpy>=1.26
+scipy>=1.10
+torch>=2.1          # only for training (train/); check.py needs just numpy and scipy

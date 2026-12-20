@@ -1,0 +1,806 @@
+[
+ {
+  "setting": "g5_V10_L2",
+  "grid": "5x5",
+  "alphabet": 10,
+  "length": 2,
+  "seeds": 100,
+  "held_out_per_seed": 5,
+  "trained": {
+   "mean": 99.4,
+   "sd": 0.7,
+   "min": 95.8,
+   "median": 100.0,
+   "max": 100.0
+  },
+  "held": {
+   "mean": 78.1,
+   "sd": 11.5,
+   "min": 38.6,
+   "median": 79.2,
+   "max": 100.0
+  },
+  "trained_whole_grid": {
+   "mean": 96.7,
+   "sd": 4.4,
+   "min": 75.0,
+   "median": 100.0,
+   "max": 100.0
+  },
+  "held_whole_grid": {
+   "mean": 32.2,
+   "sd": 24.6,
+   "min": 0.0,
+   "median": 40.0,
+   "max": 100.0
+  },
+  "possible_messages": 100,
+  "distinct_messages_mean": 23.9,
+  "posdis_mean": 0.299,
+  "topsim_mean": 0.544,
+  "clean_seeds": 0,
+  "strict_seeds": 0,
+  "loose_seeds": 17,
+  "shuffled_readable_pct": 0.0,
+  "swap": {
+   "pairs_per_seed": 400,
+   "mix_pct": 52.1,
+   "original_pct": 14.2,
+   "mix_chance_pct": 8.0
+  }
+ },
+ {
+  "setting": "g5_V5_L1",
+  "grid": "5x5",
+  "alphabet": 5,
+  "length": 1,
+  "seeds": 20,
+  "held_out_per_seed": 5,
+  "trained": {
+   "mean": 71.1,
+   "sd": 1.7,
+   "min": 67.8,
+   "median": 71.2,
+   "max": 75.5
+  },
+  "held": {
+   "mean": 55.6,
+   "sd": 9.0,
+   "min": 36.1,
+   "median": 57.0,
+   "max": 69.2
+  },
+  "trained_whole_grid": {
+   "mean": 23.8,
+   "sd": 2.8,
+   "min": 15.0,
+   "median": 25.0,
+   "max": 25.0
+  },
+  "held_whole_grid": {
+   "mean": 4.0,
+   "sd": 8.2,
+   "min": 0.0,
+   "median": 0.0,
+   "max": 20.0
+  },
+  "possible_messages": 5,
+  "distinct_messages_mean": 5.0,
+  "posdis_mean": 0.482,
+  "topsim_mean": 0.455
+ },
+ {
+  "setting": "g5_V10_L1",
+  "grid": "5x5",
+  "alphabet": 10,
+  "length": 1,
+  "seeds": 20,
+  "held_out_per_seed": 5,
+  "trained": {
+   "mean": 86.2,
+   "sd": 2.0,
+   "min": 81.4,
+   "median": 86.6,
+   "max": 88.9
+  },
+  "held": {
+   "mean": 63.8,
+   "sd": 6.7,
+   "min": 48.7,
+   "median": 64.6,
+   "max": 75.0
+  },
+  "trained_whole_grid": {
+   "mean": 47.7,
+   "sd": 3.0,
+   "min": 40.0,
+   "median": 50.0,
+   "max": 50.0
+  },
+  "held_whole_grid": {
+   "mean": 1.0,
+   "sd": 4.5,
+   "min": 0.0,
+   "median": 0.0,
+   "max": 20.0
+  },
+  "possible_messages": 10,
+  "distinct_messages_mean": 9.9,
+  "posdis_mean": 0.185,
+  "topsim_mean": 0.4
+ },
+ {
+  "setting": "g5_V25_L1",
+  "grid": "5x5",
+  "alphabet": 25,
+  "length": 1,
+  "seeds": 20,
+  "held_out_per_seed": 5,
+  "trained": {
+   "mean": 96.4,
+   "sd": 1.7,
+   "min": 92.6,
+   "median": 96.8,
+   "max": 99.2
+  },
+  "held": {
+   "mean": 54.9,
+   "sd": 11.5,
+   "min": 27.1,
+   "median": 52.8,
+   "max": 71.5
+  },
+  "trained_whole_grid": {
+   "mean": 82.0,
+   "sd": 8.9,
+   "min": 60.0,
+   "median": 85.0,
+   "max": 95.0
+  },
+  "held_whole_grid": {
+   "mean": 3.0,
+   "sd": 7.3,
+   "min": 0.0,
+   "median": 0.0,
+   "max": 20.0
+  },
+  "possible_messages": 25,
+  "distinct_messages_mean": 17.3,
+  "posdis_mean": 0.078,
+  "topsim_mean": 0.247
+ },
+ {
+  "setting": "g5_V5_L2",
+  "grid": "5x5",
+  "alphabet": 5,
+  "length": 2,
+  "seeds": 20,
+  "held_out_per_seed": 5,
+  "trained": {
+   "mean": 98.3,
+   "sd": 1.1,
+   "min": 95.8,
+   "median": 98.3,
+   "max": 100.0
+  },
+  "held": {
+   "mean": 68.9,
+   "sd": 14.1,
+   "min": 45.0,
+   "median": 71.0,
+   "max": 90.4
+  },
+  "trained_whole_grid": {
+   "mean": 90.5,
+   "sd": 5.8,
+   "min": 75.0,
+   "median": 90.0,
+   "max": 100.0
+  },
+  "held_whole_grid": {
+   "mean": 21.0,
+   "sd": 15.2,
+   "min": 0.0,
+   "median": 20.0,
+   "max": 60.0
+  },
+  "possible_messages": 25,
+  "distinct_messages_mean": 20.3,
+  "posdis_mean": 0.374,
+  "topsim_mean": 0.59,
+  "clean_seeds": 1,
+  "strict_seeds": 0,
+  "loose_seeds": 1,
+  "shuffled_readable_pct": 0.0,
+  "swap": {
+   "pairs_per_seed": 400,
+   "mix_pct": 43.7,
+   "original_pct": 13.5,
+   "mix_chance_pct": 8.0
+  }
+ },
+ {
+  "setting": "g5_V25_L2",
+  "grid": "5x5",
+  "alphabet": 25,
+  "length": 2,
+  "seeds": 20,
+  "held_out_per_seed": 5,
+  "trained": {
+   "mean": 99.6,
+   "sd": 0.6,
+   "min": 98.3,
+   "median": 100.0,
+   "max": 100.0
+  },
+  "held": {
+   "mean": 80.9,
+   "sd": 9.1,
+   "min": 62.8,
+   "median": 81.5,
+   "max": 96.7
+  },
+  "trained_whole_grid": {
+   "mean": 97.7,
+   "sd": 3.4,
+   "min": 90.0,
+   "median": 100.0,
+   "max": 100.0
+  },
+  "held_whole_grid": {
+   "mean": 34.0,
+   "sd": 19.6,
+   "min": 0.0,
+   "median": 30.0,
+   "max": 80.0
+  },
+  "possible_messages": 625,
+  "distinct_messages_mean": 24.8,
+  "posdis_mean": 0.196,
+  "topsim_mean": 0.439,
+  "clean_seeds": 0,
+  "strict_seeds": 0,
+  "loose_seeds": 11,
+  "shuffled_readable_pct": 0.0,
+  "swap": {
+   "pairs_per_seed": 400,
+   "mix_pct": 52.8,
+   "original_pct": 19.9,
+   "mix_chance_pct": 8.0
+  }
+ },
+ {
+  "setting": "g5_V5_L3",
+  "grid": "5x5",
+  "alphabet": 5,
+  "length": 3,
+  "seeds": 20,
+  "held_out_per_seed": 5,
+  "trained": {
+   "mean": 99.2,
+   "sd": 0.7,
+   "min": 97.5,
+   "median": 99.2,
+   "max": 100.0
+  },
+  "held": {
+   "mean": 82.1,
+   "sd": 12.6,
+   "min": 58.8,
+   "median": 83.8,
+   "max": 100.0
+  },
+  "trained_whole_grid": {
+   "mean": 95.2,
+   "sd": 4.4,
+   "min": 85.0,
+   "median": 95.0,
+   "max": 100.0
+  },
+  "held_whole_grid": {
+   "mean": 40.0,
+   "sd": 25.1,
+   "min": 0.0,
+   "median": 40.0,
+   "max": 100.0
+  },
+  "possible_messages": 125,
+  "distinct_messages_mean": 23.7,
+  "posdis_mean": 0.373,
+  "topsim_mean": 0.534,
+  "clean_seeds": 0,
+  "strict_seeds": 0,
+  "loose_seeds": 0,
+  "shuffled_readable_pct": 0.0
+ },
+ {
+  "setting": "g5_V10_L3",
+  "grid": "5x5",
+  "alphabet": 10,
+  "length": 3,
+  "seeds": 20,
+  "held_out_per_seed": 5,
+  "trained": {
+   "mean": 99.5,
+   "sd": 0.6,
+   "min": 98.3,
+   "median": 100.0,
+   "max": 100.0
+  },
+  "held": {
+   "mean": 84.0,
+   "sd": 12.0,
+   "min": 61.0,
+   "median": 87.1,
+   "max": 100.0
+  },
+  "trained_whole_grid": {
+   "mean": 97.5,
+   "sd": 3.0,
+   "min": 90.0,
+   "median": 100.0,
+   "max": 100.0
+  },
+  "held_whole_grid": {
+   "mean": 46.0,
+   "sd": 31.9,
+   "min": 0.0,
+   "median": 40.0,
+   "max": 100.0
+  },
+  "possible_messages": 1000,
+  "distinct_messages_mean": 25.0,
+  "posdis_mean": 0.242,
+  "topsim_mean": 0.505,
+  "clean_seeds": 0,
+  "strict_seeds": 0,
+  "loose_seeds": 3,
+  "shuffled_readable_pct": 0.0
+ },
+ {
+  "setting": "g5_V25_L3",
+  "grid": "5x5",
+  "alphabet": 25,
+  "length": 3,
+  "seeds": 20,
+  "held_out_per_seed": 5,
+  "trained": {
+   "mean": 99.6,
+   "sd": 0.6,
+   "min": 98.3,
+   "median": 100.0,
+   "max": 100.0
+  },
+  "held": {
+   "mean": 88.1,
+   "sd": 6.3,
+   "min": 75.8,
+   "median": 88.8,
+   "max": 100.0
+  },
+  "trained_whole_grid": {
+   "mean": 97.7,
+   "sd": 3.4,
+   "min": 90.0,
+   "median": 100.0,
+   "max": 100.0
+  },
+  "held_whole_grid": {
+   "mean": 47.0,
+   "sd": 23.6,
+   "min": 0.0,
+   "median": 40.0,
+   "max": 100.0
+  },
+  "possible_messages": 15625,
+  "distinct_messages_mean": 24.9,
+  "posdis_mean": 0.138,
+  "topsim_mean": 0.398,
+  "clean_seeds": 0,
+  "strict_seeds": 0,
+  "loose_seeds": 6,
+  "shuffled_readable_pct": 0.0
+ },
+ {
+  "setting": "g8_V5_L1",
+  "grid": "8x8",
+  "alphabet": 5,
+  "length": 1,
+  "seeds": 20,
+  "held_out_per_seed": 13,
+  "trained": {
+   "mean": 69.6,
+   "sd": 0.9,
+   "min": 68.0,
+   "median": 69.7,
+   "max": 71.5
+  },
+  "held": {
+   "mean": 56.7,
+   "sd": 5.4,
+   "min": 49.3,
+   "median": 56.5,
+   "max": 68.0
+  },
+  "trained_whole_grid": {
+   "mean": 9.5,
+   "sd": 0.7,
+   "min": 7.8,
+   "median": 9.8,
+   "max": 9.8
+  },
+  "held_whole_grid": {
+   "mean": 1.2,
+   "sd": 2.8,
+   "min": 0.0,
+   "median": 0.0,
+   "max": 7.7
+  },
+  "possible_messages": 5,
+  "distinct_messages_mean": 5.0,
+  "posdis_mean": 0.335,
+  "topsim_mean": 0.335
+ },
+ {
+  "setting": "g8_V10_L1",
+  "grid": "8x8",
+  "alphabet": 10,
+  "length": 1,
+  "seeds": 20,
+  "held_out_per_seed": 13,
+  "trained": {
+   "mean": 84.0,
+   "sd": 0.6,
+   "min": 83.0,
+   "median": 84.0,
+   "max": 85.2
+  },
+  "held": {
+   "mean": 73.7,
+   "sd": 5.2,
+   "min": 60.0,
+   "median": 75.2,
+   "max": 81.8
+  },
+  "trained_whole_grid": {
+   "mean": 19.3,
+   "sd": 0.7,
+   "min": 17.6,
+   "median": 19.6,
+   "max": 19.6
+  },
+  "held_whole_grid": {
+   "mean": 1.2,
+   "sd": 2.8,
+   "min": 0.0,
+   "median": 0.0,
+   "max": 7.7
+  },
+  "possible_messages": 10,
+  "distinct_messages_mean": 10.0,
+  "posdis_mean": 0.286,
+  "topsim_mean": 0.488
+ },
+ {
+  "setting": "g8_V25_L1",
+  "grid": "8x8",
+  "alphabet": 25,
+  "length": 1,
+  "seeds": 20,
+  "held_out_per_seed": 13,
+  "trained": {
+   "mean": 93.2,
+   "sd": 1.5,
+   "min": 90.5,
+   "median": 93.6,
+   "max": 95.1
+  },
+  "held": {
+   "mean": 71.5,
+   "sd": 7.1,
+   "min": 57.2,
+   "median": 70.5,
+   "max": 81.9
+  },
+  "trained_whole_grid": {
+   "mean": 41.9,
+   "sd": 2.9,
+   "min": 35.3,
+   "median": 41.2,
+   "max": 47.1
+  },
+  "held_whole_grid": {
+   "mean": 0.4,
+   "sd": 1.7,
+   "min": 0.0,
+   "median": 0.0,
+   "max": 7.7
+  },
+  "possible_messages": 25,
+  "distinct_messages_mean": 21.9,
+  "posdis_mean": 0.152,
+  "topsim_mean": 0.376
+ },
+ {
+  "setting": "g8_V5_L2",
+  "grid": "8x8",
+  "alphabet": 5,
+  "length": 2,
+  "seeds": 20,
+  "held_out_per_seed": 13,
+  "trained": {
+   "mean": 94.9,
+   "sd": 0.6,
+   "min": 93.6,
+   "median": 95.0,
+   "max": 95.9
+  },
+  "held": {
+   "mean": 74.7,
+   "sd": 8.5,
+   "min": 55.0,
+   "median": 73.7,
+   "max": 88.5
+  },
+  "trained_whole_grid": {
+   "mean": 45.4,
+   "sd": 2.7,
+   "min": 41.2,
+   "median": 46.1,
+   "max": 49.0
+  },
+  "held_whole_grid": {
+   "mean": 8.8,
+   "sd": 8.7,
+   "min": 0.0,
+   "median": 7.7,
+   "max": 23.1
+  },
+  "possible_messages": 25,
+  "distinct_messages_mean": 24.9,
+  "posdis_mean": 0.406,
+  "topsim_mean": 0.467,
+  "clean_seeds": 0,
+  "strict_seeds": 0,
+  "loose_seeds": 0,
+  "shuffled_readable_pct": 0.0,
+  "swap": {
+   "pairs_per_seed": 3136,
+   "mix_pct": 22.2,
+   "original_pct": 8.8,
+   "mix_chance_pct": 3.1
+  }
+ },
+ {
+  "setting": "g8_V10_L2",
+  "grid": "8x8",
+  "alphabet": 10,
+  "length": 2,
+  "seeds": 20,
+  "held_out_per_seed": 13,
+  "trained": {
+   "mean": 99.6,
+   "sd": 0.3,
+   "min": 99.0,
+   "median": 99.6,
+   "max": 100.0
+  },
+  "held": {
+   "mean": 85.9,
+   "sd": 7.2,
+   "min": 76.3,
+   "median": 85.4,
+   "max": 98.1
+  },
+  "trained_whole_grid": {
+   "mean": 93.9,
+   "sd": 4.1,
+   "min": 86.3,
+   "median": 94.1,
+   "max": 100.0
+  },
+  "held_whole_grid": {
+   "mean": 29.2,
+   "sd": 22.5,
+   "min": 0.0,
+   "median": 30.8,
+   "max": 76.9
+  },
+  "possible_messages": 100,
+  "distinct_messages_mean": 57.1,
+  "posdis_mean": 0.461,
+  "topsim_mean": 0.661,
+  "clean_seeds": 1,
+  "strict_seeds": 0,
+  "loose_seeds": 3,
+  "shuffled_readable_pct": 0.0,
+  "swap": {
+   "pairs_per_seed": 3136,
+   "mix_pct": 51.6,
+   "original_pct": 7.4,
+   "mix_chance_pct": 3.1
+  }
+ },
+ {
+  "setting": "g8_V25_L2",
+  "grid": "8x8",
+  "alphabet": 25,
+  "length": 2,
+  "seeds": 20,
+  "held_out_per_seed": 13,
+  "trained": {
+   "mean": 99.8,
+   "sd": 0.2,
+   "min": 99.4,
+   "median": 99.8,
+   "max": 100.0
+  },
+  "held": {
+   "mean": 88.5,
+   "sd": 4.1,
+   "min": 82.1,
+   "median": 88.6,
+   "max": 98.0
+  },
+  "trained_whole_grid": {
+   "mean": 96.4,
+   "sd": 2.6,
+   "min": 90.2,
+   "median": 97.1,
+   "max": 100.0
+  },
+  "held_whole_grid": {
+   "mean": 34.2,
+   "sd": 17.2,
+   "min": 7.7,
+   "median": 30.8,
+   "max": 69.2
+  },
+  "possible_messages": 625,
+  "distinct_messages_mean": 61.6,
+  "posdis_mean": 0.234,
+  "topsim_mean": 0.565,
+  "clean_seeds": 0,
+  "strict_seeds": 0,
+  "loose_seeds": 3,
+  "shuffled_readable_pct": 0.0,
+  "swap": {
+   "pairs_per_seed": 3136,
+   "mix_pct": 51.2,
+   "original_pct": 10.3,
+   "mix_chance_pct": 3.1
+  }
+ },
+ {
+  "setting": "g8_V5_L3",
+  "grid": "8x8",
+  "alphabet": 5,
+  "length": 3,
+  "seeds": 20,
+  "held_out_per_seed": 13,
+  "trained": {
+   "mean": 99.6,
+   "sd": 0.3,
+   "min": 99.1,
+   "median": 99.7,
+   "max": 100.0
+  },
+  "held": {
+   "mean": 86.6,
+   "sd": 7.2,
+   "min": 69.0,
+   "median": 85.9,
+   "max": 96.3
+  },
+  "trained_whole_grid": {
+   "mean": 94.5,
+   "sd": 3.8,
+   "min": 88.2,
+   "median": 96.1,
+   "max": 100.0
+  },
+  "held_whole_grid": {
+   "mean": 33.1,
+   "sd": 19.5,
+   "min": 7.7,
+   "median": 30.8,
+   "max": 69.2
+  },
+  "possible_messages": 125,
+  "distinct_messages_mean": 59.1,
+  "posdis_mean": 0.435,
+  "topsim_mean": 0.527,
+  "clean_seeds": 0,
+  "strict_seeds": 0,
+  "loose_seeds": 0,
+  "shuffled_readable_pct": 0.0
+ },
+ {
+  "setting": "g8_V10_L3",
+  "grid": "8x8",
+  "alphabet": 10,
+  "length": 3,
+  "seeds": 20,
+  "held_out_per_seed": 13,
+  "trained": {
+   "mean": 99.8,
+   "sd": 0.1,
+   "min": 99.5,
+   "median": 99.8,
+   "max": 100.0
+  },
+  "held": {
+   "mean": 91.6,
+   "sd": 3.3,
+   "min": 84.5,
+   "median": 91.6,
+   "max": 98.0
+  },
+  "trained_whole_grid": {
+   "mean": 96.6,
+   "sd": 2.2,
+   "min": 92.2,
+   "median": 96.1,
+   "max": 100.0
+  },
+  "held_whole_grid": {
+   "mean": 47.3,
+   "sd": 15.0,
+   "min": 15.4,
+   "median": 46.2,
+   "max": 76.9
+  },
+  "possible_messages": 1000,
+  "distinct_messages_mean": 62.9,
+  "posdis_mean": 0.324,
+  "topsim_mean": 0.611,
+  "clean_seeds": 0,
+  "strict_seeds": 0,
+  "loose_seeds": 0,
+  "shuffled_readable_pct": 0.0
+ },
+ {
+  "setting": "g8_V25_L3",
+  "grid": "8x8",
+  "alphabet": 25,
+  "length": 3,
+  "seeds": 20,
+  "held_out_per_seed": 13,
+  "trained": {
+   "mean": 99.9,
+   "sd": 0.1,
+   "min": 99.6,
+   "median": 100.0,
+   "max": 100.0
+  },
+  "held": {
+   "mean": 93.4,
+   "sd": 5.3,
+   "min": 82.6,
+   "median": 94.9,
+   "max": 99.5
+  },
+  "trained_whole_grid": {
+   "mean": 98.8,
+   "sd": 1.7,
+   "min": 96.1,
+   "median": 100.0,
+   "max": 100.0
+  },
+  "held_whole_grid": {
+   "mean": 59.6,
+   "sd": 25.2,
+   "min": 7.7,
+   "median": 69.2,
+   "max": 92.3
+  },
+  "possible_messages": 15625,
+  "distinct_messages_mean": 63.9,
+  "posdis_mean": 0.223,
+  "topsim_mean": 0.614,
+  "clean_seeds": 0,
+  "strict_seeds": 0,
+  "loose_seeds": 3,
+  "shuffled_readable_pct": 0.0
+ }
+]
